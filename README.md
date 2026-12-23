@@ -51,10 +51,10 @@ The piece of the code will automatically calculate VPINs and associated confiden
 prices and volumes together with them into a nice picture, which is saved to ./pics/gnc.png by default. Note that
 the calculation of VPINs is fast, but making nice pictures is slow. One may also find out more in order_flow_risk_analysis_of_ten_us_stocks.ipynb and test.py.
 
-Note that there are several differences between this implementation and the original paper:
+Note that there are several differences between this implementation and the original papers:
 
-    Easley, D., López de Prado, M. M., & O'Hara, M. (2012). Flow toxicity and liquidity in a high-frequency world. 
-    The Review of Financial Studies, 25(5), 1457-1493.
+    Easley, D., López de Prado, M. M., & O'Hara, M. (2012). Flow toxicity and liquidity in a high-frequency world. The Review of Financial Studies, 25(5), 1457-1493.
+    Easley, D., López de Prado, M., and O'Hara, M. (2016), "Discerning Information from Trade Data," Journal of Financial Economics 120(2), 269–285. https://ssrn.com/abstract=1989555
 
 For example,
 
